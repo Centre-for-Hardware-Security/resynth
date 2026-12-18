@@ -1,0 +1,11 @@
+{
+ "encoding": "directed",
+ "depth": 3,
+ "dim": 2048,
+ "vectors": "bipolar",
+ "count": "pow0.25",
+ "lengths": "full",
+ "seed": 5,
+ "visited": "shared",
+ "include_root": false
+}

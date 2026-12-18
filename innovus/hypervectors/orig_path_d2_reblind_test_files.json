@@ -1,0 +1,22 @@
+[
+ "RS_dec.toolA.new.fast.obfuscated.v.gz",
+ "RS_dec.toolB.new.fast.obfuscated.v.gz",
+ "eth_mac.toolA.new.fast.obfuscated.v.gz",
+ "eth_mac.toolB.new.fast.obfuscated.v.gz",
+ "jpegencode.toolA.new.fast.obfuscated.v.gz",
+ "jpegencode.toolB.new.fast.obfuscated.v.gz",
+ "keccak.toolA.new.fast.obfuscated.v.gz",
+ "keccak.toolB.new.fast.obfuscated.v.gz",
+ "mips32r1.toolA.new.fast.obfuscated.v.gz",
+ "mips32r1.toolB.new.fast.obfuscated.v.gz",
+ "or1200_hp.toolA.new.fast.obfuscated.v.gz",
+ "or1200_hp.toolB.new.fast.obfuscated.v.gz",
+ "othello.toolA.new.fast.obfuscated.v.gz",
+ "othello.toolB.new.fast.obfuscated.v.gz",
+ "riscv_ss_32.toolA.new.fast.obfuscated.v.gz",
+ "riscv_ss_32.toolB.new.fast.obfuscated.v.gz",
+ "sha3_fast.toolA.new.fast.obfuscated.v.gz",
+ "sha3_fast.toolB.new.fast.obfuscated.v.gz",
+ "xge_mac.toolA.new.fast.obfuscated.v.gz",
+ "xge_mac.toolB.new.fast.obfuscated.v.gz"
+]

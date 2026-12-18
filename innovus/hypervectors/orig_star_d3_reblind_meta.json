@@ -1,0 +1,17 @@
+{
+ "encoding": "star",
+ "depth": 3,
+ "dim": 2048,
+ "extra_types": [
+  "CKINVDCx10",
+  "HB3xp67",
+  "HB4xp67"
+ ],
+ "merge_vt": false,
+ "encoder": "original_encoders/model_fixedDFS_star_streaming.py",
+ "fallback_hv": "../tool/hypervectors/59_hypervector.npy",
+ "substituted_rows": {
+  "resynth": [],
+  "post_layout": []
+ }
+}
