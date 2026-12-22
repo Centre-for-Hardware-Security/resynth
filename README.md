@@ -2,7 +2,19 @@
 
 This project aims to classify the synthesis tool used to generate a digital design's netlist, solely based on the characteristics of the blind, flattened netlist itself.
 
-The paper title is "RESynth: Reverse Engineering Netlists for Logic Synthesis Tool Identification." It is submitted for consideration in DATE 2027.
+The paper title is "RESynth: Reverse Engineering Netlists for Logic Synthesis Tool Identification." It is submitted for consideration in TIFS. A preprint of the work is available and can be cited as follows:
+
+```
+@misc{xu2026resynthreverseengineeringnetlists,
+      title={RESynth: Reverse Engineering Netlists for Logic Synthesis Tool Identification}, 
+      author={Kevin Xu and Maxwell Guo and Majd Almudhry and Justin Park and Samuel Pagliarini},
+      year={2026},
+      eprint={2612.34742},
+      archivePrefix={arXiv},
+      primaryClass={cs.CR},
+      url={https://arxiv.org/abs/2612.34742}, 
+}
+```
 
 ## Directory Hierarchy
 
